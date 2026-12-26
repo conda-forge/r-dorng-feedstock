@@ -3,7 +3,7 @@
 
 package:
   name: r-dorng
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7a5db1806f3529e2e60f49921790b3bbca7ebcedc7301627a1a404b4fe251d51
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
